@@ -106,7 +106,7 @@ THE SOFTWARE.
       <dependency> <!-- Upper bounds prevention between Pipeline as YAML and JCAsC-->
         <groupId>org.apache.commons</groupId>
         <artifactId>commons-lang3</artifactId>
-        <version>3.20.0</version>
+        <version>3.22.0</version>
       </dependency>
       <!-- Jenkins 2.555.x brings asm-api plugin 9.10.1; the Jenkins parent
            still pins org.ow2.asm:asm at 9.9.1. Align to satisfy RequireUpperBoundDeps. -->
